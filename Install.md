@@ -55,3 +55,13 @@ environment.plugins.prepend('Provide',
 require('jquery')
 require("admin-lte")
 ```
+
+# images 
+
+```
+[変更前]
+<img src="dist/img/user1-128x128.jpg"
+↓
+[変更後]
+<img src="<%= image_path 'user1-128x128.jpg'%>
+```
