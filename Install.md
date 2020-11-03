@@ -1,3 +1,5 @@
+# AdminLTE
+
 ```
 $ yarn add admin-lte
 ```
@@ -7,4 +9,22 @@ $ yarn add admin-lte
 ```
 @import 'admin-lte/plugins/fontawesome-free/css/all.min';
 @import 'admin-lte/dist/css/adminlte.min';
+```
+
+- app/javascript/packs/application.js
+
+```
+require("admin-lte")
+```
+
+- app/config/webpack/environment.js
+
+```
+const webpack = require('webpack')
+environment.plugins.prepend('Provide',
+  new webpack.ProvidePlugin({
+    $: 'admin-lte/plugins/jquery/jquery',
+    jQuery: 'admin-lte/plugins/jquery/jquery',
+  })
+)
 ```
