@@ -22,3 +22,9 @@ secret_key_base: 任意の文字列を設定
 ```
 set :linked_files, %w{config/credentials/staging.key config/credentials/production.key}
 ```
+
+・ config/environments/production.rb, staging.rb
+
+```
+config.require_master_key = true
+```
