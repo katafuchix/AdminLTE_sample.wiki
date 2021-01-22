@@ -49,6 +49,12 @@ import "@fortawesome/fontawesome-free/js/all";
 @import '@fortawesome/fontawesome-free';
 ```
 
+## Gemfile
+
+```
+gem 'bootstrap-sass'
+```
+
 
 
 
