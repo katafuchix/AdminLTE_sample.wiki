@@ -26,3 +26,29 @@ environment.plugins.prepend('Provide',
 
 module.exports = environment
 ```
+
+## app/javascript/packs/application.js
+
+```
+require('jquery')
+require("admin-lte")
+
+global.toastr = require("toastr")
+import 'bootstrap'
+import "../stylesheets/application"
+
+import "@fortawesome/fontawesome-free/js/all";
+```
+
+## app/javascript/stylesheets/application.scss
+
+```
+@import 'toastr';
+@import 'admin-lte';
+@import 'bootstrap';
+@import '@fortawesome/fontawesome-free';
+```
+
+
+
+
